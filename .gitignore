@@ -1,1 +1,4 @@
-salut
+etat_*.txt
+*.tmp
+*.log
+*~
