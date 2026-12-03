@@ -2,3 +2,4 @@ etat_*.txt
 *.tmp
 *.log
 *~
+.DS_Store
