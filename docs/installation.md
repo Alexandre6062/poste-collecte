@@ -24,16 +24,16 @@ L'adresse IP est dans reseau.md.
 Sur le terminal 
 
 ssh-keygen -t ed25519
-ssh-copy-id UTILISATEUR@ADRESSE_IP
+ssh-copy-id AlexandreCaron@ADRESSE_IP
 
-Tester : `ssh UTILISATEUR@ADRESSE_IP` ne doit plus demander de mot de passe.
+Tester : `ssh alexandrecaron@ADRESSE_IP` ne doit plus demander de mot de passe.
 
 ## 4. Installer le script
 
 Sur l'ordinateur, dans le dépôt :
 
-scp scripts/etat_systeme.sh UTILISATEUR@ADRESSE_IP:~/
-ssh UTILISATEUR@ADRESSE_IP
+scp scripts/etat_systeme.sh alexandrecaron@ADRESSE_IP:~/
+ssh alexandrecaron@ADRESSE_IP
 mkdir rapports
 chmod +x etat_systeme.sh
 
@@ -53,6 +53,6 @@ Le chemin du rapport s'affiche. Le fichier `etat_...txt` est dans le dossier.
 Taper `exit`, puis sur l'ordinateur :
 
 
-scp UTILISATEUR@ADRESSE_IP:~/rapports/etat_*.txt .
+scp alexandrecaron@ADRESSE_IP:~/rapports/etat_*.txt .
 cat etat_*.txt
 
