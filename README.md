@@ -4,10 +4,10 @@ Ce projet est un petit script qui récupère les informations de base d'un ordin
 
 ## Contenu du dépôt
 
-- README.md : la page qui explique le projet.
-- scripts/etat_systeme.sh : le script qui récupère les informations du système et du réseau.
-- docs/installation.md : la fiche qui explique comment installer le projet.
-- docs/reseau.md : la fiche qui explique le réseau utilisé.
+- README.md 
+- scripts/etat_systeme.sh
+- docs/installation.md 
+- docs/reseau.md
 
 ## Procédure d'installation
 
