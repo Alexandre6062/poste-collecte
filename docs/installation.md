@@ -16,24 +16,15 @@ De la carte SD vierge jusqu'au script qui fonctionne.
 
 ## 2. Se connecter
 
-ssh UTILISATEUR@ADRESSE_IP
+ssh 
 L'adresse IP est dans reseau.md.
-
-## 3. Connexion SSH par clé
-
-Sur le terminal 
-
-ssh-keygen -t ed25519
-ssh-copy-id AlexandreCaron@ADRESSE_IP
-
-Tester : `ssh alexandrecaron@ADRESSE_IP` ne doit plus demander de mot de passe.
 
 ## 4. Installer le script
 
 Sur l'ordinateur, dans le dépôt :
 
-scp scripts/etat_systeme.sh alexandrecaron@ADRESSE_IP:~/
-ssh alexandrecaron@ADRESSE_IP
+scp scripts/etat_systeme.sh alexandrecaron
+ssh alexandrecaron
 mkdir rapports
 chmod +x etat_systeme.sh
 
@@ -52,7 +43,6 @@ Le chemin du rapport s'affiche. Le fichier `etat_...txt` est dans le dossier.
 
 Taper `exit`, puis sur l'ordinateur :
 
-
-scp alexandrecaron@ADRESSE_IP:~/rapports/etat_*.txt .
+cd alexandrecaron~/rapports/etat_*.txt .
 cat etat_*.txt
 
